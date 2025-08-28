@@ -69,3 +69,4 @@ Material baseado no livro Lógica de Programação e Algoritmos com JavaScript, 
 
 Este material é apenas para fins educacionais e de estudo.# LivroJs-cap1
 # LivroJs-cap1
+# LivroJS-cap2
